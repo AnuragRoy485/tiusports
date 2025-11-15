@@ -16,7 +16,7 @@ export default function Home() {
       icon: <Trophy className="h-10 w-10 text-primary" />,
       title: "Championship Tournaments",
       description:
-        "Witness thrilling finals for Cricket, Football, and Basketball.",
+        "Cricket, Football, Kabaddi, Arm Wrestling, and more.",
     },
     {
       icon: <Users className="h-10 w-10 text-primary" />,
@@ -56,7 +56,7 @@ export default function Home() {
             playsInline
             className="absolute left-0 top-0 h-full w-full object-cover"
           >
-            <source src="https://videos.pexels.com/video-files/4772874/4772874-hd_1920_1080_25fps.mp4" type="video/mp4" />
+            <source src="https://videos.pexels.com/video-files/853888/853888-hd_1920_1080_25fps.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent" />
