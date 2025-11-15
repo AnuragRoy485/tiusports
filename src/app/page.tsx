@@ -2,12 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Trophy, Users, Award, Medal } from "lucide-react";
+import { Trophy, Users, Award } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { TiuLogo } from "@/components/tiu-logo";
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === "hero-stadium");
   const galleryImages = PlaceHolderImages.filter((img) =>
     img.id.startsWith("feature-")
   );
@@ -17,7 +16,7 @@ export default function Home() {
       icon: <Trophy className="h-10 w-10 text-primary" />,
       title: "Championship Tournaments",
       description:
-        "Cricket, Football, Kabaddi, Arm Wrestling and etc.",
+        "Witness thrilling finals for Cricket, Football, and Basketball.",
     },
     {
       icon: <Users className="h-10 w-10 text-primary" />,
@@ -26,9 +25,9 @@ export default function Home() {
     },
     {
       icon: <Award className="h-10 w-10 text-primary" />,
-      title: "Fun & Games",
+      title: "Interactive Sports",
       description:
-        "Participate in interactive games and win exciting prizes and merchandise.",
+        "Win medals, trophies, and recognitions.",
     },
   ];
 
@@ -49,17 +48,17 @@ export default function Home() {
       </header>
 
       <main className="flex-1">
-        <section className="relative flex h-[calc(100vh-5rem)] w-full items-center justify-center">
-          {heroImage && (
-            <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
-              fill
-              className="object-cover"
-              priority
-              data-ai-hint={heroImage.imageHint}
-            />
-          )}
+        <section className="relative flex h-[calc(100vh-5rem)] w-full items-center justify-center overflow-hidden">
+           <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="absolute left-0 top-0 h-full w-full object-cover"
+          >
+            <source src="https://videos.pexels.com/video-files/4772874/4772874-hd_1920_1080_25fps.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent" />
           <div className="relative z-10 mx-4 max-w-4xl text-center text-primary-foreground">
             <h1 className="font-headline text-5xl font-extrabold tracking-tight sm:text-7xl md:text-8xl">
