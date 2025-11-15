@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Trophy, Users, Award } from "lucide-react";
+import { Trophy, Users, Award, Medal } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { TiuLogo } from "@/components/tiu-logo";
 
@@ -17,7 +17,7 @@ export default function Home() {
       icon: <Trophy className="h-10 w-10 text-primary" />,
       title: "Championship Tournaments",
       description:
-        "Witness thrilling finals for Cricket, Football, and Basketball.",
+        "Cricket, Football, Kabaddi, Arm Wrestling and etc.",
     },
     {
       icon: <Users className="h-10 w-10 text-primary" />,
@@ -63,7 +63,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent" />
           <div className="relative z-10 mx-4 max-w-4xl text-center text-primary-foreground">
             <h1 className="font-headline text-5xl font-extrabold tracking-tight sm:text-7xl md:text-8xl">
-              Something is Cooking... Stay Tuned!
+              Something is Cooking... <br/> Stay Tuned!
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-foreground/80 md:text-xl">
               Techno India University is bringing you the most awaited sports event of the year.
@@ -127,7 +127,7 @@ export default function Home() {
       </main>
 
       <footer className="border-t py-8">
-        <div className="container flex flex-col items-center justify-between gap-4 md:flex-row">
+        <div className="container flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
           <div className="flex items-center gap-2">
             <TiuLogo className="h-8 w-8 text-muted-foreground" />
             <p className="text-sm text-muted-foreground">
