@@ -28,17 +28,5 @@
     "description": "A cricket bat leaning against the stumps on a pitch.",
     "imageUrl": "https://images.unsplash.com/photo-1593341646782-e0b495cff86d?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjcmlja2V0JTIwZ2FtZXxlbnwwfHx8fDE3NjQ3NjQ1NTl8MA",
     "imageHint": "cricket game"
-  },
-  {
-    "id": "feature-kabaddi-new",
-    "description": "A dynamic shot of a kabaddi player mid-raid, trying to tag an opponent.",
-    "imageUrl": "https://images.unsplash.com/photo-1629242343759-33b63219b5b2?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "imageHint": "kabaddi action"
-  },
-  {
-    "id": "feature-wrestling-new",
-    "description": "Two wrestlers locked in a grapple during an intense match.",
-    "imageUrl": "https://images.unsplash.com/photo-1533777528790-c6996cffa35e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d3Jlc3RsaW5nJTIwbWF0Y2h8ZW58MHx8fHwxNzYzMTI5MTIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageHint": "wrestling match"
   }
 ]
