@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-stadium",
+      "description": "A wide shot of a modern, empty sports stadium under bright lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1522778526097-ce0a22ceb253?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcG9ydHMlMjBzdGFkaXVtfGVufDB8fHx8MTc2MzIwMDY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sports stadium"
+    },
+    {
+      "id": "feature-basketball",
+      "description": "A close-up shot of a basketball going through a hoop.",
+      "imageUrl": "https://images.unsplash.com/photo-1576438307992-e580fc658883?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwaG9vcHxlbnwwfHx8fDE3NjMxNTE4NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball hoop"
+    },
+    {
+      "id": "feature-soccer",
+      "description": "A soccer ball resting on the green grass of a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2NjZXIlMjBiYWxsfGVufDB8fHx8MTc2MzExMDU3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soccer ball"
+    },
+    {
+      "id": "feature-running",
+      "description": "Runners on a track, captured with motion blur to convey speed.",
+      "imageUrl": "https://images.unsplash.com/photo-1474546652694-a33dd8161d66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxydW5uaW5nJTIwdHJhY2t8ZW58MHx8fHwxNzYzMTk1MTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running track"
+    },
+    {
+      "id": "feature-cricket",
+      "description": "A cricket bat leaning against the stumps on a pitch.",
+      "imageUrl": "https://images.unsplash.com/photo-1733141812371-63a06997fac4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjcmlja2V0JTIwZ2FtZXxlbnwwfHx8fDE3NjMyMDM4MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cricket game"
+    }
+  ]
 }
