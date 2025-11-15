@@ -49,16 +49,16 @@
       "imageHint": "cricket game"
     },
     {
-      "id": "feature-kabaddi",
-      "description": "Two kabaddi players in action on the court during a match.",
-      "imageUrl": "https://plus.unsplash.com/premium_photo-1678299387434-a6984c78a005?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "kabaddi match"
+      "id": "feature-kabaddi-new",
+      "description": "A dynamic shot of a kabaddi player mid-raid, trying to tag an opponent.",
+      "imageUrl": "https://picsum.photos/seed/kabaddi1/600/600",
+      "imageHint": "kabaddi action"
     },
     {
-      "id": "feature-wrestling",
-      "description": "Two wrestlers competing in a match on a wrestling mat.",
-      "imageUrl": "https://images.unsplash.com/photo-1599599810694-b5b37304c048?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "arm wrestling"
+      "id": "feature-wrestling-new",
+      "description": "Two wrestlers locked in a grapple during an intense match.",
+      "imageUrl": "https://images.unsplash.com/photo-1533777528790-c6996cffa35e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d3Jlc3RsaW5nJTIwbWF0Y2h8ZW58MHx8fHwxNzYzMTI5MTIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wrestling match"
     }
   ]
 }
