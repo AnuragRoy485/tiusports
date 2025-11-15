@@ -52,12 +52,12 @@ export default function Home() {
       <main className="flex-1">
         <section className="relative flex h-[calc(100vh-5rem)] w-full items-center justify-center overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1580261450048-a75b91363941?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-            alt="A dark, empty sports stadium in black and white"
+            src="https://images.unsplash.com/photo-1551958214-2d59cc746d5f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="A soccer player juggling a ball in a dramatic black and white photo with a smoky background"
             fill
             className="object-cover"
             priority
-            data-ai-hint="stadium dark"
+            data-ai-hint="soccer player dark"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent" />
           <div className="relative z-10 mx-4 max-w-4xl text-center text-primary-foreground">
