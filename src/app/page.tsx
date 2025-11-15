@@ -7,17 +7,10 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Trophy, Users, Award } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { TiuLogo } from "@/components/tiu-logo";
-import { Carousel, CarouselContent, CarouselItem } from "@/components/ui/carousel";
-import Autoplay from "embla-carousel-autoplay";
-import React from "react";
 
 export default function Home() {
   const galleryImages = PlaceHolderImages.filter((img) =>
     img.id.startsWith("feature-")
-  );
-
-  const heroImages = PlaceHolderImages.filter((img) =>
-    img.id.startsWith("hero-")
   );
 
   const features = [
@@ -40,10 +33,6 @@ export default function Home() {
     },
   ];
 
-  const plugin = React.useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: false })
-  );
-
   return (
     <div className="flex min-h-[100dvh] flex-col bg-background">
       <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -62,28 +51,14 @@ export default function Home() {
 
       <main className="flex-1">
         <section className="relative flex h-[calc(100vh-5rem)] w-full items-center justify-center overflow-hidden">
-          <Carousel
-            plugins={[plugin.current]}
-            className="absolute left-0 top-0 h-full w-full"
-            onMouseEnter={plugin.current.stop}
-            onMouseLeave={plugin.current.reset}
-            opts={{ loop: true }}
-          >
-            <CarouselContent>
-              {heroImages.map((image) => (
-                <CarouselItem key={image.id}>
-                  <Image
-                    src={image.imageUrl}
-                    alt={image.description}
-                    fill
-                    className="object-cover"
-                    priority
-                    data-ai-hint={image.imageHint}
-                  />
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-          </Carousel>
+          <Image
+            src="https://images.unsplash.com/photo-1580261450048-a75b91363941?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="A dark, empty sports stadium in black and white"
+            fill
+            className="object-cover"
+            priority
+            data-ai-hint="stadium dark"
+          />
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent" />
           <div className="relative z-10 mx-4 max-w-4xl text-center text-primary-foreground">
             <h1 className="font-headline text-5xl font-extrabold tracking-tight sm:text-7xl md:text-8xl">
