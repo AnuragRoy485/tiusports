@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "hero-soccer-dark",
+      "description": "A soccer player juggling a ball in a dramatic black and white photo with a smoky background",
+      "imageUrl": "https://images.unsplash.com/photo-1551958214-2d59cc746d5f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "soccer player dark"
+    },
+    {
       "id": "hero-stadium",
       "description": "A wide shot of a modern, empty sports stadium under bright lights.",
       "imageUrl": "https://images.unsplash.com/photo-1534375754046-291eefbbeff7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcG9ydHMlMjBzdGFkaXVtfGVufDB8fHx8MTc2MzIwMDY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -51,7 +57,7 @@
     {
       "id": "feature-kabaddi-new",
       "description": "A dynamic shot of a kabaddi player mid-raid, trying to tag an opponent.",
-      "imageUrl": "https://picsum.photos/seed/kabaddi1/600/600",
+      "imageUrl": "https://images.unsplash.com/photo-1622434193569-b5cb8416c174?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "kabaddi action"
     },
     {
