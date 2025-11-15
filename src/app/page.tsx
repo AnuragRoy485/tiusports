@@ -5,6 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Trophy, Users, Award } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { TiuLogo } from "@/components/tiu-logo";
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find((img) => img.id === "hero-stadium");
@@ -34,10 +35,10 @@ export default function Home() {
 
   return (
     <div className="flex min-h-[100dvh] flex-col bg-background">
-      <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container flex h-16 items-center justify-between">
           <Link href="#" className="flex items-center gap-2">
-            <Logo className="h-8 w-8 text-primary" />
+            <TiuLogo className="h-10 w-10 text-primary" />
             <span className="font-headline text-xl font-bold">
               Sportify
             </span>
@@ -129,7 +130,7 @@ export default function Home() {
       <footer className="border-t py-8">
         <div className="container flex flex-col items-center justify-between gap-4 md:flex-row">
           <div className="flex items-center gap-2">
-            <Logo className="h-6 w-6 text-muted-foreground" />
+            <TiuLogo className="h-8 w-8 text-muted-foreground" />
             <p className="text-sm text-muted-foreground">
               Techno India University Sports Orientation 2025
             </p>
