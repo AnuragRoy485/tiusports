@@ -7,15 +7,33 @@
       "imageHint": "sports stadium"
     },
     {
+      "id": "hero-soccer-action",
+      "description": "A soccer player kicking a ball on a green field during a match.",
+      "imageUrl": "https://images.unsplash.com/photo-1518091043644-c1d44575b66b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "soccer action"
+    },
+    {
+      "id": "hero-basketball-dunk",
+      "description": "A basketball player dunking the ball with force and energy.",
+      "imageUrl": "https://images.unsplash.com/photo-1559521783-1d1599583485?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "basketball dunk"
+    },
+    {
+      "id": "hero-cricket-bowling",
+      "description": "A cricket bowler in action, about to release the ball on the pitch.",
+      "imageUrl": "https://images.unsplash.com/photo-1595355639145-d41c009b0a70?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "cricket bowling"
+    },
+    {
       "id": "feature-basketball",
       "description": "A close-up shot of a basketball going through a hoop.",
-      "imageUrl": "https://images.unsplash.com/photo-1503078921872-c3e4d857c380?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYXNrZXRiYWxsJTIwaG9vcHxlbnwwfHx8fDE3NjMxNTE4NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1576438307992-e580fc658883?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwaG9vcHxlbnwwfHx8fDE3NjMxNTE4NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "basketball hoop"
     },
     {
       "id": "feature-soccer",
       "description": "A soccer ball resting on the green grass of a field.",
-      "imageUrl": "https://images.unsplash.com/photo-1634114441919-7636abb21cae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb2NjZXIlMjBiYWxsfGVufDB8fHx8MTc2MzExMDU3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1575361204480-aadea25e6e68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2NjZXIlMjBiYWxsfGVufDB8fHx8MTc2MzExMDU3NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "soccer ball"
     },
     {
@@ -27,19 +45,19 @@
     {
       "id": "feature-cricket",
       "description": "A cricket bat leaning against the stumps on a pitch.",
-      "imageUrl": "https://images.unsplash.com/photo-1624193634221-33b652971323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjcmlja2V0JTIwZ2FtZXxlbnwwfHx8fDE3NjMyMDM4MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1593341646782-e0b495cff86d?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjcmlja2V0JTIwZ2FtZXxlbnwwfHx8fDE3NjQ3NjQ1NTl8MA",
       "imageHint": "cricket game"
     },
     {
       "id": "feature-kabaddi",
       "description": "Two kabaddi players in action on the court during a match.",
-      "imageUrl": "https://picsum.photos/seed/kabaddi/600/600",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1678299387434-a6984c78a005?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "kabaddi match"
     },
     {
       "id": "feature-wrestling",
       "description": "Two wrestlers competing in a match on a wrestling mat.",
-      "imageUrl": "https://images.unsplash.com/photo-1758520144482-6f5a570a6727?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcm0lMjB3cmVzdGxpbmd8ZW58MHx8fHwxNzYzMjA0OTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1599599810694-b5b37304c048?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "arm wrestling"
     }
   ]
