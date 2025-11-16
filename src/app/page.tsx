@@ -33,7 +33,7 @@ export default function Home() {
     },
   ];
   
-  const logoUrl = '/logo.png'; // Using local logo
+  const logoUrl = '/logo.png';
 
   return (
     <div className="flex min-h-[100dvh] flex-col bg-background">
@@ -54,13 +54,16 @@ export default function Home() {
       <main className="flex-1">
         <section className="relative flex h-[calc(100vh-5rem)] w-full items-center justify-center overflow-hidden">
           <video
-            src="/sports-video.mp4"
+            poster={heroImage?.imageUrl}
             autoPlay
             loop
             muted
             playsInline
             className="absolute inset-0 h-full w-full object-cover"
-          />
+          >
+            <source src="/sports-video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent" />
           <div className="relative z-10 mx-4 max-w-4xl text-center text-primary-foreground">
             <h1 className="font-headline text-5xl font-extrabold tracking-tight sm:text-7xl md:text-8xl">
