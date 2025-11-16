@@ -1,14 +1,14 @@
-import Image from 'next/image';
-import type { ImageProps } from 'next/image';
+// Using a standard img tag to bypass Next.js image optimization issues.
 
-const logoUrl = "https://i.ibb.co/L8LX1L6/image.png";
+// The props for this component are now based on HTML `<img>` attributes.
+export function TiuLogo(props: React.ImgHTMLAttributes<HTMLImageElement>) {
+  const logoUrl = 'https://i.ibb.co/L8LX1L6/image.png';
 
-export function TiuLogo(props: Omit<ImageProps, 'src' | 'alt'>) {
-  // Set appropriate width and height for the logo to fit in the header
+  // Defaulting width and height for the logo to fit in the header.
   const { width = 48, height = 48, ...rest } = props;
 
   return (
-    <Image
+    <img
       src={logoUrl}
       alt="Techno India University Logo"
       width={width}
