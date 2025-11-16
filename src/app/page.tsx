@@ -68,7 +68,7 @@ export default function Home() {
               Something is Cooking... <br/> Stay Tuned!
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg text-foreground/80 md:text-xl">
-              Techno India University is bringing you the most awaited sports event of the year.
+              College Sports: Where Passion Meets Pride
             </p>
             <div className="mt-8 inline-block rounded-xl border-4 border-primary bg-background/20 p-4 backdrop-blur-sm">
               <p className="font-headline text-3xl font-bold text-white sm:text-4xl">
@@ -133,11 +133,11 @@ export default function Home() {
           <div className="flex items-center gap-2">
             <TiuLogo className="h-8 w-8" />
             <p className="text-sm text-muted-foreground">
-              Techno India University Sports Orientation 2025
+              Techno India University Sports
             </p>
           </div>
           <p className="text-sm text-muted-foreground">
-            Get Ready to Play.
+            College Sports: Where Passion Meets Pride
           </p>
         </div>
       </footer>
