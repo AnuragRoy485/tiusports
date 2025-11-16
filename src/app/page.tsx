@@ -39,7 +39,7 @@ export default function Home() {
       <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container flex h-20 items-center justify-between">
           <Link href="#" className="flex items-center gap-3">
-            <TiuLogo className="h-12 w-12" />
+            <TiuLogo className="h-12 w-auto" />
             <span className="font-headline text-lg font-bold sm:text-xl md:text-2xl">
               Techno India University Sports
             </span>
@@ -131,7 +131,7 @@ export default function Home() {
       <footer className="border-t py-8">
         <div className="container flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
           <div className="flex items-center gap-2">
-            <TiuLogo className="h-8 w-8" />
+            <TiuLogo className="h-8 w-auto" />
             <p className="text-sm text-muted-foreground">
               Techno India University Sports
             </p>
