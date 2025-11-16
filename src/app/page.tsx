@@ -42,7 +42,7 @@ export default function Home() {
           <Link href="#" className="flex items-center gap-3">
             <img src={logoUrl} alt="Techno India University Logo" className="h-12 w-auto" />
             <span className="font-headline text-lg font-bold sm:text-xl md:text-2xl">
-              Techno India University
+              Techno India University Sports
             </span>
           </Link>
           <Button asChild className="hidden transition-transform duration-300 hover:scale-105 md:flex">
@@ -132,7 +132,7 @@ export default function Home() {
           <div className="flex items-center gap-2">
             <img src={logoUrl} alt="Techno India University Logo" className="h-8 w-auto" />
             <p className="text-sm text-muted-foreground">
-              Techno India University
+              Techno India University Sports
             </p>
           </div>
           <p className="text-sm text-muted-foreground">
