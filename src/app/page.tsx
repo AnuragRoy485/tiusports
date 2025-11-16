@@ -53,16 +53,14 @@ export default function Home() {
 
       <main className="flex-1">
         <section className="relative flex h-[calc(100vh-5rem)] w-full items-center justify-center overflow-hidden">
-        {heroImage && (
-            <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
-              fill
-              className="object-cover"
-              priority
-              data-ai-hint={heroImage.imageHint}
-            />
-          )}
+          <video
+            src="/sports-video.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="absolute inset-0 h-full w-full object-cover"
+          />
           <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/70 to-transparent" />
           <div className="relative z-10 mx-4 max-w-4xl text-center text-primary-foreground">
             <h1 className="font-headline text-5xl font-extrabold tracking-tight sm:text-7xl md:text-8xl">
