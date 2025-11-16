@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Trophy, Users, Award } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Toaster } from "@/components/ui/toaster";
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find((img) => img.id === "hero-soccer-dark");
@@ -142,6 +143,7 @@ export default function Home() {
           </p>
         </div>
       </footer>
+      <Toaster />
     </div>
   );
 }
