@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Trophy, Users, Award } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { TiuLogo } from "@/components/tiu-logo";
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find((img) => img.id === "hero-soccer-dark");
@@ -33,13 +32,15 @@ export default function Home() {
         "Win medals, trophies, and recognitions.",
     },
   ];
+  
+  const logoUrl = 'https://i.ibb.co/L8LX1L6/image.png';
 
   return (
     <div className="flex min-h-[100dvh] flex-col bg-background">
       <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container flex h-20 items-center justify-between">
           <Link href="#" className="flex items-center gap-3">
-            <TiuLogo />
+            <img src={logoUrl} alt="Techno India University Logo" className="h-12 w-auto" />
             <span className="font-headline text-lg font-bold sm:text-xl md:text-2xl">
               Techno India University
             </span>
@@ -131,7 +132,7 @@ export default function Home() {
       <footer className="border-t py-8">
         <div className="container flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
           <div className="flex items-center gap-2">
-            <TiuLogo width={32} height={32} />
+            <img src={logoUrl} alt="Techno India University Logo" className="h-8 w-auto" />
             <p className="text-sm text-muted-foreground">
               Techno India University
             </p>
@@ -143,3 +144,5 @@ export default function Home() {
       </footer>
     </div>
   );
+}
+    
