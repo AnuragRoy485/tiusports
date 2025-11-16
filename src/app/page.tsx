@@ -33,7 +33,7 @@ export default function Home() {
     },
   ];
   
-  const logoUrl = 'https://upload.wikimedia.org/wikipedia/en/5/52/Techno_India_University_logo.png';
+  const logoUrl = 'https://i.ibb.co/L8LX1L6/image.png';
 
   return (
     <div className="flex min-h-[100dvh] flex-col bg-background">
@@ -145,5 +145,4 @@ export default function Home() {
       <Toaster />
     </div>
   );
-}
     
