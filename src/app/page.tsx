@@ -74,7 +74,7 @@ export default function Home() {
             </p>
             <div className="mt-8 inline-block rounded-xl border-4 border-primary bg-background/20 p-4 backdrop-blur-sm">
               <p className="font-headline text-3xl font-bold text-white sm:text-4xl">
-                November 26th - 27th, 2025
+                November 27th - 28th, 2025
               </p>
             </div>
             <div className="mt-8">
